@@ -1,0 +1,31 @@
+# --- Private notes ---
+docs/
+
+# --- AI assistants / agent tooling ---
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.code-review-graph/
+AGENTS.md
+.codex/
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.windsurf/
+.github/copilot-instructions.md
+
+# --- KiCad: local state, locks, backups ---
+*.kicad_prl
+*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+*.bak
+
+# --- Simulation / export outputs ---
+*.raw
+*.cir
+erc.rpt

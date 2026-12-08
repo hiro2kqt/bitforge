@@ -1,0 +1,4515 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid 7413672a-c4ce-4ffa-adb8-af77c50c1046)
+	(paper "A3")
+	(title_block (title "bitforge - Logic gates (RTL)"))
+	(lib_symbols
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Transistor_BJT:2N3904"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2N3904"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=E 2=B 3=C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NPN Transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO?92*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N3904_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "2N3904_1_1"
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.778) (xy 1.778 -1.27) (xy 2.286 -2.286) (xy 1.27 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Simulation_SPICE:VDC"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.0254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "V"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "1"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage source, DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "simulation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VDC_0_0"
+				(polyline
+					(pts
+						(xy -1.27 0.254) (xy 1.27 0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.762 -0.254) (xy -1.27 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -0.254) (xy -0.254 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.254) (xy 0.762 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 1.905 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "VDC_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VDC_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Simulation_SPICE:VPULSE"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.0254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "V"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "VPULSE"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://ngspice.sourceforge.io/docs/ngspice-html-manual/manual.xhtml#sec_Independent_Sources_for"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Voltage source, pulse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "PULSE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Sim.Params" "y1=0 y2=1 td=2n tr=2n tf=2n tw=50n per=100n"
+				(at 2.54 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "ki_keywords" "simulation"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VPULSE_0_0"
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy -1.397 -0.762) (xy -1.143 0.762) (xy -0.127 0.762) (xy 0.127 -0.762) (xy 1.143 -0.762)
+						(xy 1.397 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "+"
+					(at 0 1.905 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "VPULSE_0_1"
+				(circle
+					(center 0 0)
+					(radius 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "VPULSE_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VDC")
+		(at 50.8 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae3332b8-8b45-4095-b861-1de9d88eb660")
+		(property "Reference" "V1"
+			(at 54.61 74.93 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "5V"
+			(at 54.61 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 50.8 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 50.8 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "V"
+			(at 54.61 80.01 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "DC"
+			(at 54.61 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 54.61 82.55000000000001 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "dc=5"
+			(at 48.26 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "1" (uuid "6714a5ad-2262-4c06-9331-251752e7016b"))
+		(pin "2" (uuid "3a8e1afc-e514-4666-9b41-a00a951cfcf1"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "V1") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 50.8 71.12) (xy 50.8 66.04)) (stroke (width 0) (type default)) (uuid "b6f4eebc-36a3-4c1f-8693-047dc8865c95"))
+	(label "VCC" (at 50.8 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3f235bbb-254b-4775-8dc8-3be0aacaa4b9"))
+	(wire (pts (xy 50.8 81.28) (xy 50.8 86.36)) (stroke (width 0) (type default)) (uuid "b2fe45ed-ce65-405b-ba2d-dd97b851dcdd"))
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bbacb592-fad8-41e2-8199-55c959b189ac")
+		(property "Reference" "#PWR01"
+			(at 54.61 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 54.61 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 50.8 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 50.8 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "12d48e4c-4d2b-4a5f-b5ee-5d82db4fc3b1"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR01") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 50.8 86.36) (xy 43.18 86.36)) (stroke (width 0) (type default)) (uuid "22fe975e-d083-4b52-8e3f-cebfc28113a5"))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 43.18 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3fbd22a0-daa7-4345-8c97-d437ecdc6c84")
+		(property "Reference" "#FLG01"
+			(at 46.99 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "PWR_FLAG"
+			(at 46.99 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 43.18 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 43.18 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e4ea3459-3d15-4645-b215-62653dd1e82c"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#FLG01") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VPULSE")
+		(at 76.2 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "90cdd5c2-57b0-4087-90e3-039143616943")
+		(property "Reference" "V2"
+			(at 80.01 74.93 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "IN 0/5V"
+			(at 80.01 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 76.2 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 76.2 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "V"
+			(at 80.01 80.01 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "PULSE"
+			(at 80.01 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 80.01 82.55000000000001 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "y1=0 y2=5 td=0.5m tr=1u tf=1u tw=1m per=2m"
+			(at 73.66 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "1" (uuid "99cea2c0-5906-40ee-8be0-88145b9d1e2f"))
+		(pin "2" (uuid "be0f73f8-88b5-4d34-9ecc-cc6b8ce7076e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "V2") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 76.2 71.12) (xy 76.2 66.04)) (stroke (width 0) (type default)) (uuid "2305ea24-4091-40f2-80fc-e8d07b974faf"))
+	(label "IN" (at 76.2 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6e29a2be-3917-4db7-8b7c-692bbc21db0e"))
+	(wire (pts (xy 76.2 81.28) (xy 76.2 86.36)) (stroke (width 0) (type default)) (uuid "565fd6bd-d499-4279-9d42-57c5e6d3267b"))
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2fbbe203-8442-41d4-b648-7f0d395a9d80")
+		(property "Reference" "#PWR02"
+			(at 80.01 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 80.01 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 76.2 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 76.2 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3dd38e36-ef14-4de5-b984-683126bccc5e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR02") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 106.68 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8dfa97b6-6065-4996-b630-ae3ebcd86149")
+		(property "Reference" "R1"
+			(at 110.49000000000001 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 110.49000000000001 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 106.68 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 106.68 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ba288f93-1bc1-4b2a-a44c-a5db913e32b1"))
+		(pin "2" (uuid "34605498-909c-4bcd-9d15-af7fadac34eb"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R1") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 106.68 64.77) (xy 106.68 60.96)) (stroke (width 0) (type default)) (uuid "8c13823a-9c6e-4e96-b88b-4c29db2c4c55"))
+	(label "IN" (at 106.68 60.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a8b59a72-729b-4e52-8076-2db1352593da"))
+	(wire (pts (xy 106.68 72.39) (xy 106.68 76.2)) (stroke (width 0) (type default)) (uuid "a7cc1849-a3ed-46e5-8b3b-817fb4c90b76"))
+	(wire (pts (xy 106.68 76.2) (xy 116.84 76.2)) (stroke (width 0) (type default)) (uuid "ac01127e-6de7-41cd-b67b-e5d121cade9d"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 121.92 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a01b275c-5780-4032-b828-c4e3a80e8fbe")
+		(property "Reference" "Q1"
+			(at 125.73 74.93 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 125.73 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 121.92 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 121.92 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 125.73 80.01 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 125.73 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 125.73 82.55000000000001 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 119.38 93.98 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5cff3e1e-6220-42f2-ae52-28abc15ef9ce"))
+		(pin "2" (uuid "647f3644-527c-48b1-b877-4fb5dcbb0136"))
+		(pin "3" (uuid "e6bb798b-04c7-48d4-ade6-5db6a4dbda63"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q1") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 124.46 81.28) (xy 124.46 86.36)) (stroke (width 0) (type default)) (uuid "aa4f774c-a6ed-42f6-af37-15e662bbe6f7"))
+	(symbol
+		(lib_id "power:GND")
+		(at 124.46 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "03628e68-f8e5-47c6-9101-e31fbb15d06d")
+		(property "Reference" "#PWR03"
+			(at 128.26999999999998 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 128.26999999999998 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 124.46 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 124.46 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c31ed22a-979b-4a89-b067-c7a18318deb0"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR03") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 124.46 60.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "34b581eb-f490-4216-901a-08f68eef3def")
+		(property "Reference" "R2"
+			(at 128.26999999999998 59.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 128.26999999999998 62.230000000000004 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 124.46 60.96 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 124.46 60.96 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c8def700-2e32-43ac-9804-87c219545b7a"))
+		(pin "2" (uuid "1cf10b7a-4c8d-4a14-9251-c24eb4e2a771"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R2") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 124.46 57.15) (xy 124.46 53.34)) (stroke (width 0) (type default)) (uuid "25e9a97a-0085-4d2d-8e66-e73e77f82c25"))
+	(label "VCC" (at 124.46 53.34 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "89c50ed5-79d1-4249-8e62-5794f4eddd66"))
+	(wire (pts (xy 124.46 64.77) (xy 124.46 67.31)) (stroke (width 0) (type default)) (uuid "c954875e-997b-4741-b3b4-d018d7eecd79"))
+	(wire (pts (xy 124.46 67.31) (xy 124.46 71.12)) (stroke (width 0) (type default)) (uuid "80dbda6b-c2a3-4810-b1ea-cfc28e0537be"))
+	(wire (pts (xy 124.46 67.31) (xy 137.16 67.31)) (stroke (width 0) (type default)) (uuid "370b8d30-b6f3-4883-9aa4-7b225fce50a3"))
+	(label "OUT" (at 137.16 67.31 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "04a3c556-adf2-45f6-9fe7-5ef5f3017cc9"))
+	(junction (at 124.46 67.31) (diameter 0) (color 0 0 0 0) (uuid "cbb506df-a3d2-42be-82a4-e9f12ed98578"))
+	(text ".tran 1u 4m"
+		(exclude_from_sim no)
+		(at 50.8 101.6 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "56fbb2be-b655-4290-b8d5-9fb254de9db0")
+	)
+	(text "NOT (RTL inverter): IN=0V -> Q1 off -> OUT~5V ; IN=5V -> Q1 saturated -> OUT~0.1V\nIb=(5-0.7)/10k=0.43mA ; Ic(sat)=(5-0.2)/1k=4.8mA ; need Ib>Ic/beta(~48uA) -> ~9x margin"
+		(exclude_from_sim yes)
+		(at 50.8 109.22 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d400b04f-7be7-4bfd-a61d-7428f963a674")
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VPULSE")
+		(at 165.1 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbda61d5-1f4d-4ace-bc7b-2e8c31eda191")
+		(property "Reference" "V3"
+			(at 168.91 74.93 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "A 0/5V"
+			(at 168.91 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 165.1 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 165.1 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "V"
+			(at 168.91 80.01 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "PULSE"
+			(at 168.91 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 168.91 82.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "y1=0 y2=5 td=0.5m tr=1u tf=1u tw=0.5m per=1m"
+			(at 162.56 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "1" (uuid "5f7be0d4-a303-403c-a99c-1ef26d641fa1"))
+		(pin "2" (uuid "f8967bb9-135d-440b-8ce2-13fb33132c90"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "V3") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 165.1 71.12) (xy 165.1 66.04)) (stroke (width 0) (type default)) (uuid "55ce29bb-0c17-44ed-a667-0726ffd26b19"))
+	(label "A" (at 165.1 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7a193714-5808-4a58-ba06-7a006be3bc7a"))
+	(wire (pts (xy 165.1 81.28) (xy 165.1 86.36)) (stroke (width 0) (type default)) (uuid "1f1a5c37-7b63-48d2-b232-6de1151016a7"))
+	(symbol
+		(lib_id "power:GND")
+		(at 165.1 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e096b4c7-1266-4ce9-ba10-079f1fcbb5fa")
+		(property "Reference" "#PWR04"
+			(at 168.91 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 168.91 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 165.1 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 165.1 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "06762a28-7551-4c8b-b708-b9bb7edea73b"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR04") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Simulation_SPICE:VPULSE")
+		(at 228.6 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b1fa8b48-cca4-42cb-8273-e8d1f2e57f6c")
+		(property "Reference" "V4"
+			(at 232.41 74.93 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "B 0/5V"
+			(at 232.41 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 228.6 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 228.6 76.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "V"
+			(at 232.41 80.01 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "PULSE"
+			(at 232.41 81.28 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 232.41 82.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "y1=0 y2=5 td=0.5m tr=1u tf=1u tw=1m per=2m"
+			(at 226.06 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(pin "1" (uuid "655bd185-cd0d-440d-b7a3-832c9c295248"))
+		(pin "2" (uuid "3935f47a-d00f-4788-9d5c-da3ac92e5065"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "V4") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 228.6 71.12) (xy 228.6 66.04)) (stroke (width 0) (type default)) (uuid "65138b63-2e8a-47d6-9737-9a9d28a8ad86"))
+	(label "B" (at 228.6 66.04 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a301ecd2-fb63-458f-bc35-5cc06e9e071f"))
+	(wire (pts (xy 228.6 81.28) (xy 228.6 86.36)) (stroke (width 0) (type default)) (uuid "3fd5ea51-7beb-4a27-ae9d-346f799a234f"))
+	(symbol
+		(lib_id "power:GND")
+		(at 228.6 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d7f2dd57-f18b-4489-ac29-fcb04ea74121")
+		(property "Reference" "#PWR05"
+			(at 232.41 85.09 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 232.41 87.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 228.6 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 228.6 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "fa15204d-26ee-4a98-97eb-c362fe62dc60"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR05") (unit 1))
+			)
+		)
+	)
+	(text "Shared inputs for 2-input gates: A toggles every 0.5ms, B every 1ms\n-> .tran 4m covers all 4 (A,B) combinations: 11, 01, 10, 00"
+		(exclude_from_sim yes)
+		(at 165.1 109.22 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3438f872-0a23-4993-88cd-a4fa624224bf")
+	)
+	(text "NOR = NOT(A OR B)"
+		(exclude_from_sim yes)
+		(at 20.32 119.38 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "7dbef6f4-e3ad-44d7-aa47-fe2a31bf207e")
+	)
+	(text "2 transistors in parallel: any input high pulls NOR low"
+		(exclude_from_sim yes)
+		(at 20.32 123.19 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "c248f773-ffe3-4a2b-91aa-e7a740e8b1b4")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 20.32 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "23de8f06-9508-48df-897e-13c93b3ed33d")
+		(property "Reference" "R3"
+			(at 24.13 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 24.13 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 20.32 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 20.32 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "2f1067c8-2fcc-4f64-b031-4ba73474f7e7"))
+		(pin "2" (uuid "b73e1d78-7cc9-448d-95d7-89008cb92205"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R3") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 20.32 135.89) (xy 20.32 132.08)) (stroke (width 0) (type default)) (uuid "ca723afc-725a-4433-a76f-d5d7ff2753aa"))
+	(label "A" (at 20.32 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c1c6245b-4bb0-42fb-bd21-c99dcbb0e200"))
+	(wire (pts (xy 20.32 143.51) (xy 20.32 147.32)) (stroke (width 0) (type default)) (uuid "64fbaa57-4440-43c4-8fa9-bb557a875067"))
+	(wire (pts (xy 20.32 147.32) (xy 30.48 147.32)) (stroke (width 0) (type default)) (uuid "c54175fd-d02d-4f45-9c0d-eee6fb9cddf6"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 35.56 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "742328e2-6c78-4045-a14d-680834a357a8")
+		(property "Reference" "Q2"
+			(at 39.37 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 39.37 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 35.56 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 35.56 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 39.37 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 39.37 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 39.37 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 39.37 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "bfdfca21-afa0-4bac-8e9d-e1c077fa899a"))
+		(pin "2" (uuid "e8e21e40-89ec-4122-878a-3c958d90ef97"))
+		(pin "3" (uuid "91716d83-a255-440b-a6e6-aad2b5df2368"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q2") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 38.1 142.24) (xy 38.1 139.7)) (stroke (width 0) (type default)) (uuid "e80bad8e-55a2-41d2-9230-f40eeb911a54"))
+	(label "NOR" (at 38.1 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "17f99925-2f0f-4d91-8d08-cf0f7328be15"))
+	(wire (pts (xy 38.1 152.4) (xy 38.1 154.94)) (stroke (width 0) (type default)) (uuid "63368792-8f1a-4b8d-a7cb-604daa796957"))
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "72a58ba5-334c-4fbf-9996-dabebe911c51")
+		(property "Reference" "#PWR06"
+			(at 41.91 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 41.91 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 38.1 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 38.1 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "4bb0cfa1-84a1-440c-bee2-96bcf758b4ef"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR06") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "628d3bdf-75f3-4520-a9a0-446f2c753dc7")
+		(property "Reference" "R4"
+			(at 57.15 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 57.15 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 53.34 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 53.34 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "cc87a900-379d-46a4-a49a-533d7a00248b"))
+		(pin "2" (uuid "fe3884b5-f15c-4201-92dc-981cd2e61ae2"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R4") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 53.34 135.89) (xy 53.34 132.08)) (stroke (width 0) (type default)) (uuid "6af10bc9-5cbb-4450-9f84-443ef1a8dac6"))
+	(label "B" (at 53.34 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b8a6122c-17e6-42af-970d-3714bda8789b"))
+	(wire (pts (xy 53.34 143.51) (xy 53.34 147.32)) (stroke (width 0) (type default)) (uuid "9b1c0f3a-c661-4414-a5b0-39de4ba373b1"))
+	(wire (pts (xy 53.34 147.32) (xy 63.5 147.32)) (stroke (width 0) (type default)) (uuid "fb024262-210f-4f1c-a70b-3ac2cd1aa850"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 68.58 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "703d407a-934b-4508-b658-880c3c0adfe0")
+		(property "Reference" "Q3"
+			(at 72.39 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 72.39 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 68.58 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 68.58 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 72.39 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 72.39 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 72.39 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 72.39 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "bd55e2cb-eea3-44de-bf81-754e9de92ceb"))
+		(pin "2" (uuid "78edb821-3bff-41a6-a269-331020d91198"))
+		(pin "3" (uuid "8efe7dc2-7c03-438b-b087-f9fb9d6af156"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q3") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 71.12 142.24) (xy 71.12 139.7)) (stroke (width 0) (type default)) (uuid "d8112d67-d5be-4f0f-be04-cd1301e81a52"))
+	(label "NOR" (at 71.12 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f3ea568-5659-4dfa-9886-004ee57060f8"))
+	(wire (pts (xy 71.12 152.4) (xy 71.12 154.94)) (stroke (width 0) (type default)) (uuid "1ff817ab-e23b-48b8-8056-4757ae5925a6"))
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6eb2505a-12b8-4a2c-95d8-cb80a1b5af36")
+		(property "Reference" "#PWR07"
+			(at 74.93 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 74.93 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 71.12 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ae1fa3ba-45d1-4b0c-858d-4629aa284cba"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR07") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 88.9 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "64fce961-fb8b-4115-8fd1-d2dd37759b7a")
+		(property "Reference" "R5"
+			(at 92.71 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 92.71 143.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 88.9 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 88.9 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "a8c9575f-4395-444c-ab0d-704c6211ef7b"))
+		(pin "2" (uuid "108a4ce5-dbc6-4550-85e8-438119a3d4d3"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R5") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 88.9 138.43) (xy 88.9 135.89)) (stroke (width 0) (type default)) (uuid "d188488d-47bf-4cec-8aeb-190785278970"))
+	(label "VCC" (at 88.9 135.89 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6ae328f2-0fac-4846-9d97-fc920f41a6ce"))
+	(wire (pts (xy 88.9 146.05) (xy 88.9 148.59)) (stroke (width 0) (type default)) (uuid "a3d410af-e23e-45cc-8f23-1f9b091e2605"))
+	(label "NOR" (at 88.9 148.59 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bc14fe54-33f0-4eb5-87fa-aca687fc38e1"))
+	(text "OR = NOT(NOR)"
+		(exclude_from_sim yes)
+		(at 109.22 119.38 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "3d15b515-a153-4de1-a1c7-44f500a0fcf7")
+	)
+	(text "NOR + inverter"
+		(exclude_from_sim yes)
+		(at 109.22 123.19 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "70b86a82-d2d4-4379-8095-0c6a0196fd95")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 109.22 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae7e9189-f222-483f-b99f-2a96732ef7a4")
+		(property "Reference" "R6"
+			(at 113.03 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 113.03 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 109.22 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 109.22 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "55c8ca93-35ba-4d21-9f08-1de0f2dc6b3c"))
+		(pin "2" (uuid "3d8cebc7-f878-4fb1-94d5-3795175e260d"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R6") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 109.22 135.89) (xy 109.22 132.08)) (stroke (width 0) (type default)) (uuid "734cff98-6a5c-4621-8dd5-d551221a82b7"))
+	(label "A" (at 109.22 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4bbcbdc6-4349-478f-86da-c7d5e2f66a0a"))
+	(wire (pts (xy 109.22 143.51) (xy 109.22 147.32)) (stroke (width 0) (type default)) (uuid "f940b7e3-eba1-41f0-8d6e-0b59cc7218b0"))
+	(wire (pts (xy 109.22 147.32) (xy 119.38 147.32)) (stroke (width 0) (type default)) (uuid "3869d0ca-350a-47f6-9235-3162f69e73f1"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 124.46 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ed68dfe8-9bb1-4c1f-a95d-719519206f0f")
+		(property "Reference" "Q4"
+			(at 128.27 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 128.27 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 124.46 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 124.46 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 128.27 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 128.27 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 128.27 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 128.27 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "dbfa4bb6-9491-4cb8-80d7-2532296ada3e"))
+		(pin "2" (uuid "4b893b55-f51d-4118-9d00-17a2d87255c7"))
+		(pin "3" (uuid "3f3e8256-8bf3-415c-bc75-9ccc5437ee0c"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q4") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 127 142.24) (xy 127 139.7)) (stroke (width 0) (type default)) (uuid "2f174912-9880-48bd-a1d9-8331b6efd5c0"))
+	(label "OR_N" (at 127 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1b45bdec-1397-4125-9c2b-e952d35e8bab"))
+	(wire (pts (xy 127 152.4) (xy 127 154.94)) (stroke (width 0) (type default)) (uuid "c3e8d3ba-9511-4fcd-989d-ea0f46c12d75"))
+	(symbol
+		(lib_id "power:GND")
+		(at 127 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5018d42f-bb78-4b7e-9bca-b32add994081")
+		(property "Reference" "#PWR08"
+			(at 130.81 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 130.81 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 127 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 127 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "780c3616-862b-444a-9769-80fdf39a5c3b"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR08") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 142.24 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c81decd8-9379-47f9-a60b-9180b395eb1c")
+		(property "Reference" "R7"
+			(at 146.05 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 146.05 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 142.24 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 142.24 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "99764502-5ce3-4e96-a57f-5989a01cfd1b"))
+		(pin "2" (uuid "c40479df-3d44-4320-a9d5-7742d9959159"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R7") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 142.24 135.89) (xy 142.24 132.08)) (stroke (width 0) (type default)) (uuid "d266046b-37e4-43c8-afd7-a4dfb91df050"))
+	(label "B" (at 142.24 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9b4e7639-ed8f-4535-8a41-43076f0f89ab"))
+	(wire (pts (xy 142.24 143.51) (xy 142.24 147.32)) (stroke (width 0) (type default)) (uuid "dc344686-b310-423d-99ed-2357a2640b4c"))
+	(wire (pts (xy 142.24 147.32) (xy 152.4 147.32)) (stroke (width 0) (type default)) (uuid "559fe30c-8d5a-4a0c-815a-159c7f0e1dd9"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 157.48 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c5ea2100-2e2d-442d-b929-ab56491a8696")
+		(property "Reference" "Q5"
+			(at 161.29 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 161.29 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 157.48 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 157.48 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 161.29 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 161.29 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 161.29 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 161.29 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5bca062b-2b20-4f56-acc3-2f515ec83fd9"))
+		(pin "2" (uuid "b49f9997-47ff-475d-ae37-cc5341b07bbf"))
+		(pin "3" (uuid "4686cfe1-45ad-485f-9998-d647af97df54"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q5") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 160.02 142.24) (xy 160.02 139.7)) (stroke (width 0) (type default)) (uuid "302a4dd3-4ef5-467e-a3d5-17ce17c27da1"))
+	(label "OR_N" (at 160.02 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f3681690-2179-481c-8d54-5b0741a0f910"))
+	(wire (pts (xy 160.02 152.4) (xy 160.02 154.94)) (stroke (width 0) (type default)) (uuid "f5f1fb5f-df7f-4007-ba29-c44862a99163"))
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cda59028-d7f9-4704-8e8f-9ac48658148b")
+		(property "Reference" "#PWR09"
+			(at 163.83 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 163.83 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 160.02 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 160.02 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "2b9b4678-0f49-43bb-b961-bbaf1c5f5745"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR09") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 177.8 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1a8257fc-134f-4430-a099-d7643aa8a213")
+		(property "Reference" "R8"
+			(at 181.61 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 181.61 143.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 177.8 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 177.8 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d1f8f4a5-e57c-4f3f-8716-7fe3fbe56f45"))
+		(pin "2" (uuid "b56223c2-ee4e-4d1e-8b37-6dfb5a137e9c"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R8") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 177.8 138.43) (xy 177.8 135.89)) (stroke (width 0) (type default)) (uuid "0e7d97db-abd6-40d1-9676-6f3dd71d7ae8"))
+	(label "VCC" (at 177.8 135.89 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3317b036-1181-43cc-8cf5-22c63d164ec5"))
+	(wire (pts (xy 177.8 146.05) (xy 177.8 148.59)) (stroke (width 0) (type default)) (uuid "4c0c5468-ff18-45b1-99e7-7e4f49234b68"))
+	(label "OR_N" (at 177.8 148.59 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "45f5fcf2-3221-4403-87ea-a24ce6898834"))
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b63f593-14e4-4a71-9120-3a5652d6426e")
+		(property "Reference" "R9"
+			(at 194.31 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 194.31 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 190.5 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 190.5 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3467fb10-775f-4daa-bb0a-402d18003e6e"))
+		(pin "2" (uuid "53e89d43-bcd6-4c9d-b5ee-37c6865a1cd2"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R9") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 190.5 135.89) (xy 190.5 132.08)) (stroke (width 0) (type default)) (uuid "349c4f66-a983-4b72-b93b-8e65e428584a"))
+	(label "OR_N" (at 190.5 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3e63f991-f90f-4e85-9791-053f509cb8a0"))
+	(wire (pts (xy 190.5 143.51) (xy 190.5 147.32)) (stroke (width 0) (type default)) (uuid "914783c3-ff13-4a19-a468-e19af3eb635c"))
+	(wire (pts (xy 190.5 147.32) (xy 200.66 147.32)) (stroke (width 0) (type default)) (uuid "66bfa42c-22ef-41d8-8777-c14f2e32e3f9"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 205.74 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ff62f26-1960-4256-89bd-8664d4d5dd5b")
+		(property "Reference" "Q6"
+			(at 209.55 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 209.55 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 205.74 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 205.74 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 209.55 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 209.55 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 209.55 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 209.55 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e5bc68ea-23d1-4bb9-a977-1426e0642c5e"))
+		(pin "2" (uuid "f927aee7-0029-4222-b2af-49a25fa45adc"))
+		(pin "3" (uuid "439878ff-d8ec-49dd-bf28-63b9dff6ec71"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q6") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 208.28 142.24) (xy 208.28 139.7)) (stroke (width 0) (type default)) (uuid "ab021a18-6936-4c30-a98d-5db289041b73"))
+	(label "OR" (at 208.28 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d82d6c63-98e7-4ca4-86bb-8aea6e7bf736"))
+	(wire (pts (xy 208.28 152.4) (xy 208.28 154.94)) (stroke (width 0) (type default)) (uuid "edcb00b6-e9c3-40a8-b985-114c05238a45"))
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9626a292-dc72-4c8f-914c-a9d458dc3e28")
+		(property "Reference" "#PWR10"
+			(at 212.09 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 212.09 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 208.28 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 208.28 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9f2f0240-83b0-43a2-94bf-f52737b74576"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR10") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "437bec4c-52fd-422a-a794-63f89813602e")
+		(property "Reference" "R10"
+			(at 229.87 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 229.87 143.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 226.06 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 226.06 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5895e3a1-475a-49ef-9c63-433939d97bb2"))
+		(pin "2" (uuid "52900f8c-7ba3-4f6c-83fc-a0022d7f4d94"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R10") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 226.06 138.43) (xy 226.06 135.89)) (stroke (width 0) (type default)) (uuid "7617f0fa-43c1-4ec5-952e-f8d5135f451a"))
+	(label "VCC" (at 226.06 135.89 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "65b58bb9-891f-471a-8503-379af5437080"))
+	(wire (pts (xy 226.06 146.05) (xy 226.06 148.59)) (stroke (width 0) (type default)) (uuid "79e09a3e-c602-4eda-bd54-87e693f44783"))
+	(label "OR" (at 226.06 148.59 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7e2fb08b-727f-4f0a-ab1a-4a1fe231a33a"))
+	(text "NAND = NOT(A AND B)"
+		(exclude_from_sim yes)
+		(at 246.38 119.38 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b60fdb1f-bf98-4c7d-ba7d-fa6d84f0cb39")
+	)
+	(text "2 transistors in series: NAND goes low only when A and B are both high"
+		(exclude_from_sim yes)
+		(at 246.38 123.19 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "837624c0-5064-40b0-8f9f-dad93d253924")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 246.38 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6bf236a0-39b7-4c48-ae30-dbc1c1252a0a")
+		(property "Reference" "R11"
+			(at 250.19 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 250.19 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 246.38 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 246.38 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f414c4b9-32db-4d3d-81ce-3c64d19db86c"))
+		(pin "2" (uuid "ca187c20-7e1d-4f67-ab4c-be8a2fa94b6f"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R11") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 246.38 135.89) (xy 246.38 132.08)) (stroke (width 0) (type default)) (uuid "0db03a1e-e81b-423c-b9cc-436b006054bf"))
+	(label "A" (at 246.38 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bfeebb3b-cb5e-4dac-a331-110b408cf77b"))
+	(wire (pts (xy 246.38 143.51) (xy 246.38 147.32)) (stroke (width 0) (type default)) (uuid "b987fbee-0439-46f5-a398-81e709281547"))
+	(wire (pts (xy 246.38 147.32) (xy 256.54 147.32)) (stroke (width 0) (type default)) (uuid "1fcb24a5-73c8-4d29-ba6a-1e067891b626"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 261.62 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dfa82771-1f43-43c4-82a5-fdcea960c940")
+		(property "Reference" "Q7"
+			(at 265.43 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 265.43 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 261.62 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 261.62 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 265.43 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 265.43 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 265.43 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 265.43 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "fa929dc8-7c8f-4218-9236-49f7e72f0f95"))
+		(pin "2" (uuid "a8c9f9ab-f73d-4000-b21d-5f5c55160cda"))
+		(pin "3" (uuid "765da264-3fe8-42f7-b75c-e0f9710d1fcc"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q7") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 264.16 142.24) (xy 264.16 139.7)) (stroke (width 0) (type default)) (uuid "9fba33dd-24b7-497f-baae-c5bde4573332"))
+	(label "NAND" (at 264.16 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c027ff95-41ed-4ad1-80c7-13ee464ce997"))
+	(wire (pts (xy 264.16 152.4) (xy 264.16 154.94)) (stroke (width 0) (type default)) (uuid "cd1e9dda-aacc-49a3-98b3-e3673627b0b5"))
+	(label "NAND_M" (at 264.16 154.94 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2ae460ce-40b3-4885-84cd-3cc113d3e910"))
+	(symbol
+		(lib_id "Device:R")
+		(at 279.4 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c1896a03-ac33-462d-9250-a870b37baa4f")
+		(property "Reference" "R12"
+			(at 283.21 138.43 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 283.21 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 279.4 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 279.4 139.7 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d3fcbf82-c58d-4bfe-be9f-8eb7cf3d0930"))
+		(pin "2" (uuid "41628c74-0016-4205-adea-1956e4e077ee"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R12") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 279.4 135.89) (xy 279.4 132.08)) (stroke (width 0) (type default)) (uuid "6b314f05-b9c0-4e5e-9851-1ee7aaf0d4db"))
+	(label "B" (at 279.4 132.08 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c79b1d4d-e2b3-41fa-ad35-faa419832c79"))
+	(wire (pts (xy 279.4 143.51) (xy 279.4 147.32)) (stroke (width 0) (type default)) (uuid "411ecd55-afac-438d-bd8b-fac3a0877674"))
+	(wire (pts (xy 279.4 147.32) (xy 289.56 147.32)) (stroke (width 0) (type default)) (uuid "378b5de7-e9c9-4d1c-94df-cfe829ffcab4"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 294.64 147.32 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "96a933e4-3fcc-4eef-a4a5-5d319254f569")
+		(property "Reference" "Q8"
+			(at 298.45 146.05 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 298.45 148.59 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 294.64 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 294.64 147.32 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 298.45 151.13 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 298.45 152.4 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 298.45 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 298.45 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9fea868a-0924-4b1a-8085-cc1728e5eee2"))
+		(pin "2" (uuid "eb737e5f-6bdd-4dd4-ad90-1a9935471a14"))
+		(pin "3" (uuid "c77bd76d-c470-4b3b-bc28-afa7aa272c91"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q8") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 297.18 142.24) (xy 297.18 139.7)) (stroke (width 0) (type default)) (uuid "027a9d06-34b3-4a4b-a202-dcedfb2067e1"))
+	(label "NAND_M" (at 297.18 139.7 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2d3b607e-b6f8-4081-ba9a-0e7466df8742"))
+	(wire (pts (xy 297.18 152.4) (xy 297.18 154.94)) (stroke (width 0) (type default)) (uuid "020f5c34-052e-4331-85a4-f693e496eb3f"))
+	(symbol
+		(lib_id "power:GND")
+		(at 297.18 154.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ef0b56eb-8daf-48df-91ea-4e7ed9807b67")
+		(property "Reference" "#PWR11"
+			(at 300.99 153.67 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 300.99 156.21 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 297.18 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 297.18 154.94 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "4101dfe3-35bb-4d41-8f58-18e230168283"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR11") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 314.96 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1a5c18ad-8625-471a-afa1-1301a25f9fd1")
+		(property "Reference" "R13"
+			(at 318.77 140.97 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 318.77 143.51 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 314.96 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 314.96 142.24 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b640552e-27a8-4b42-b0ec-54cb5603f557"))
+		(pin "2" (uuid "1ab70038-d664-4474-870b-2ea7b553a252"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R13") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 314.96 138.43) (xy 314.96 135.89)) (stroke (width 0) (type default)) (uuid "63006322-cdb2-41b5-9fbb-6e8cd0321ea1"))
+	(label "VCC" (at 314.96 135.89 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4a273421-8a17-402d-b126-aea9724b13b5"))
+	(wire (pts (xy 314.96 146.05) (xy 314.96 148.59)) (stroke (width 0) (type default)) (uuid "74493737-6964-4c38-a0c1-c6ca38eb15ad"))
+	(label "NAND" (at 314.96 148.59 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "66b05ab9-def7-44f6-8934-86884ec06edf"))
+	(text "AND = NOT(NAND)"
+		(exclude_from_sim yes)
+		(at 20.32 168.91 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "dc9d0357-b83d-4297-afbe-22d4f2c1a519")
+	)
+	(text "NAND + inverter"
+		(exclude_from_sim yes)
+		(at 20.32 172.72 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "360a6b6c-0bdc-42cd-b11b-c362568a4d3a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 20.32 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "76480244-cd2b-4837-b354-d864e7e82190")
+		(property "Reference" "R14"
+			(at 24.13 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 24.13 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 20.32 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 20.32 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ef2f89fd-c8e1-46cc-b0b5-55315484c04a"))
+		(pin "2" (uuid "0f0ab5c5-fade-4c5a-933d-b7fc01300fee"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R14") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 20.32 185.42) (xy 20.32 181.61)) (stroke (width 0) (type default)) (uuid "e21a4159-3202-4f7c-8099-df92e7a064e3"))
+	(label "A" (at 20.32 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0bc7ff1b-7f6a-4600-af63-5aa3cb8c46af"))
+	(wire (pts (xy 20.32 193.04) (xy 20.32 196.85)) (stroke (width 0) (type default)) (uuid "b24da563-ddbf-4e10-ac24-eeb27f8a9a62"))
+	(wire (pts (xy 20.32 196.85) (xy 30.48 196.85)) (stroke (width 0) (type default)) (uuid "9e2a8155-227a-4234-be42-509fed1c6857"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 35.56 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6faacd5d-d2ba-47a0-9227-803158ada433")
+		(property "Reference" "Q9"
+			(at 39.37 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 39.37 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 35.56 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 35.56 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 39.37 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 39.37 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 39.37 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 39.37 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "15676f9e-f443-49a9-9b29-a4f0b879d28e"))
+		(pin "2" (uuid "f9f055e3-0810-40b6-a43b-a75921a4484d"))
+		(pin "3" (uuid "fd71b4fa-358e-4a81-86bf-a24bf1230ddc"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q9") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 38.1 191.77) (xy 38.1 189.23)) (stroke (width 0) (type default)) (uuid "d414149f-80af-42a2-b82d-9786b40eabf9"))
+	(label "AND_N" (at 38.1 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d93fc4ec-698f-48cf-a276-bbbe3a378c2a"))
+	(wire (pts (xy 38.1 201.93) (xy 38.1 204.47)) (stroke (width 0) (type default)) (uuid "e186e55e-d51c-412e-92eb-644d484f7448"))
+	(label "AND_M" (at 38.1 204.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1ccb2119-19ea-462e-8553-3eaa8fa361f9"))
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "adf2c86c-3655-4e3c-b3a8-a003da6681f7")
+		(property "Reference" "R15"
+			(at 57.15 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 57.15 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 53.34 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 53.34 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "204ead6e-3c48-49e7-b4c6-7222255100b0"))
+		(pin "2" (uuid "c6a91f4c-eaed-4ca7-b625-b36b75bf0067"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R15") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 53.34 185.42) (xy 53.34 181.61)) (stroke (width 0) (type default)) (uuid "649f42fa-33b4-4e06-9917-3290de4e2da1"))
+	(label "B" (at 53.34 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8c5f558e-efd0-423f-9a15-c180c4684a6d"))
+	(wire (pts (xy 53.34 193.04) (xy 53.34 196.85)) (stroke (width 0) (type default)) (uuid "d578b41a-17de-4ec4-b5c5-2aa028a6360e"))
+	(wire (pts (xy 53.34 196.85) (xy 63.5 196.85)) (stroke (width 0) (type default)) (uuid "835457d7-fc88-46e1-a467-a58a0f73b0d9"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 68.58 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d1f92c47-855d-48a5-a201-d09e5110fd70")
+		(property "Reference" "Q10"
+			(at 72.39 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 72.39 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 68.58 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 68.58 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 72.39 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 72.39 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 72.39 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 72.39 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9a710557-a835-4b44-b40e-44922a943f70"))
+		(pin "2" (uuid "cc10b1c1-dd98-4855-a71f-d7d26fe3b989"))
+		(pin "3" (uuid "82bbb8af-462b-464e-9407-576e38b27fbf"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q10") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 71.12 191.77) (xy 71.12 189.23)) (stroke (width 0) (type default)) (uuid "bc33febd-5554-49db-a40e-4db4d5b2172e"))
+	(label "AND_M" (at 71.12 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e2360f9f-e19e-468c-bd71-dee58064d4a6"))
+	(wire (pts (xy 71.12 201.93) (xy 71.12 204.47)) (stroke (width 0) (type default)) (uuid "c895c67e-0070-437d-80d4-df55a856afa4"))
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e1624eb-98bc-447f-ba85-44bbbc44b71c")
+		(property "Reference" "#PWR12"
+			(at 74.93 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 74.93 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 71.12 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ab9df401-eee7-407d-9dfd-48a6c0672d8d"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR12") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 88.9 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4903ccd0-ac48-4216-aaac-dca08a0b0922")
+		(property "Reference" "R16"
+			(at 92.71 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 92.71 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 88.9 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 88.9 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f6e80d4c-6bd7-47bc-8b16-4a4bca5df33c"))
+		(pin "2" (uuid "54bd23b1-a439-43a3-8370-64f3248a670e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R16") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 88.9 187.96) (xy 88.9 185.42)) (stroke (width 0) (type default)) (uuid "23dbfe13-27c7-422c-ad93-ff4b2b511c65"))
+	(label "VCC" (at 88.9 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "06a904ef-5f31-420a-93d1-60652e9a5814"))
+	(wire (pts (xy 88.9 195.58) (xy 88.9 198.12)) (stroke (width 0) (type default)) (uuid "151ca137-f946-4f68-81ca-cca954aa8f6a"))
+	(label "AND_N" (at 88.9 198.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0d44d3f5-015a-4261-bd65-d9cb3f8e3b7f"))
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c39930ad-e70a-4b9d-9e49-5dff16208b1b")
+		(property "Reference" "R17"
+			(at 105.41 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 105.41 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 101.6 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 101.6 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "87da89c5-eccd-4e66-9bea-ee691c58e815"))
+		(pin "2" (uuid "a135d5f9-71f1-4b5e-8ea0-cb1e30cefc5d"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R17") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 101.6 185.42) (xy 101.6 181.61)) (stroke (width 0) (type default)) (uuid "a316624f-2466-4756-8632-3e5f2d019670"))
+	(label "AND_N" (at 101.6 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cfdd66bf-e6ac-4a1d-98fe-f260c5f83a17"))
+	(wire (pts (xy 101.6 193.04) (xy 101.6 196.85)) (stroke (width 0) (type default)) (uuid "b819fca1-2e75-4542-9bbf-6cc0458c226b"))
+	(wire (pts (xy 101.6 196.85) (xy 111.76 196.85)) (stroke (width 0) (type default)) (uuid "7f40ae6c-710f-4c54-9d7e-a3ad7f15610b"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 116.84 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb073ce8-3aec-4517-a072-3cacf4a5c704")
+		(property "Reference" "Q11"
+			(at 120.65 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 120.65 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 116.84 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 116.84 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 120.65 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 120.65 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 120.65 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 120.65 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5252eb41-2f9f-4ca4-b3d5-f28a4345e68e"))
+		(pin "2" (uuid "d9571627-4c0d-4040-a189-a1a41fb2db45"))
+		(pin "3" (uuid "76710570-cb7b-4533-91c8-79b214263b11"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q11") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 119.38 191.77) (xy 119.38 189.23)) (stroke (width 0) (type default)) (uuid "a0e5f1b2-13db-45b0-8b96-d50cf8a4ba16"))
+	(label "AND" (at 119.38 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1afce074-ccfc-4062-aa5f-d6755392c1e9"))
+	(wire (pts (xy 119.38 201.93) (xy 119.38 204.47)) (stroke (width 0) (type default)) (uuid "0d127f8a-3ef2-4f9c-8340-bfd73e378677"))
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "252e2f8d-da86-4887-bbc5-1458e409616f")
+		(property "Reference" "#PWR13"
+			(at 123.19 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 123.19 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 119.38 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 119.38 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "85fd185c-d138-4415-9d37-630ef66cb6fd"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR13") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "99e0287a-4bb2-4c87-ac7f-0535755e296d")
+		(property "Reference" "R18"
+			(at 140.97 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 140.97 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 137.16 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 137.16 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "727bdc2a-3959-474e-8989-21b3d1b730ea"))
+		(pin "2" (uuid "3d93d554-1e3b-48e1-8d24-b1117f5a2fa1"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R18") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 137.16 187.96) (xy 137.16 185.42)) (stroke (width 0) (type default)) (uuid "71c5ad67-c929-4daf-95cc-d4030bd82cf4"))
+	(label "VCC" (at 137.16 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2e7f392a-dda8-459d-b2e2-103e0aec7614"))
+	(wire (pts (xy 137.16 195.58) (xy 137.16 198.12)) (stroke (width 0) (type default)) (uuid "235c4041-4c0c-4c32-b4a8-e0b1ef1388d7"))
+	(label "AND" (at 137.16 198.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4b3d67e5-af96-4e13-b46f-3f8c4657c1ec"))
+	(text "XOR = NOT(NOR(A,B) OR (A AND B))"
+		(exclude_from_sim yes)
+		(at 157.48 168.91 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "d2051b35-f03f-4842-b8de-33fc97d96f63")
+	)
+	(text "Output stage: Q driven by NOR in parallel with series pair (A,B). OUT=1 when A != B"
+		(exclude_from_sim yes)
+		(at 157.48 172.72 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "b7236414-af28-481d-85eb-c9a64dea7047")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 157.48 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0f75604-edce-4d9b-8d6e-c8cac14ac17f")
+		(property "Reference" "R19"
+			(at 161.29 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 161.29 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 157.48 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 157.48 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "cbfe8db1-3275-476a-b2de-6e6f681b8e78"))
+		(pin "2" (uuid "b97c2db5-3512-4119-809c-0d2d7184f88e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R19") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 157.48 185.42) (xy 157.48 181.61)) (stroke (width 0) (type default)) (uuid "074ca7c8-ac66-4c5f-acf3-3ac91e7d75d6"))
+	(label "A" (at 157.48 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ef028650-e076-4cbe-8ed7-0edec3c3877e"))
+	(wire (pts (xy 157.48 193.04) (xy 157.48 196.85)) (stroke (width 0) (type default)) (uuid "33d7fcc6-3fb1-4ae0-b64c-c877917a371e"))
+	(wire (pts (xy 157.48 196.85) (xy 167.64 196.85)) (stroke (width 0) (type default)) (uuid "bcc9ff3e-6f6f-4d49-b668-83c22f1c4eff"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 172.72 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6318356e-336a-4b65-83c3-77a6b9707d7b")
+		(property "Reference" "Q12"
+			(at 176.53 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 176.53 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 172.72 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 172.72 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 176.53 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 176.53 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 176.53 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 176.53 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "0c603915-4593-4d17-8eaa-37bc6f98025c"))
+		(pin "2" (uuid "cb224519-7062-485d-bbbe-d9d1779986c9"))
+		(pin "3" (uuid "b713a97c-41a0-45ca-8302-db55b14f235d"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q12") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 175.26 191.77) (xy 175.26 189.23)) (stroke (width 0) (type default)) (uuid "891edc79-15cc-40d4-b34d-906bb98568bd"))
+	(label "XOR_N" (at 175.26 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "965136a5-d19d-4e8f-adda-c5cd97844b62"))
+	(wire (pts (xy 175.26 201.93) (xy 175.26 204.47)) (stroke (width 0) (type default)) (uuid "c7031579-d6fa-4b21-adea-0417345fd9e6"))
+	(symbol
+		(lib_id "power:GND")
+		(at 175.26 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39ef03a8-9371-4fb3-8a14-1c738205c959")
+		(property "Reference" "#PWR14"
+			(at 179.07 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 179.07 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 175.26 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 175.26 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f5598ffa-ab02-4041-b49e-24de985ed101"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR14") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b677f84b-8366-4b3e-a3bf-398fd23519c1")
+		(property "Reference" "R20"
+			(at 194.31 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 194.31 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 190.5 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 190.5 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "862a5a5e-32da-4094-a132-1e96feb3f394"))
+		(pin "2" (uuid "eb0725fc-d454-43f1-9d47-dbc0d183e986"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R20") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 190.5 185.42) (xy 190.5 181.61)) (stroke (width 0) (type default)) (uuid "8847d805-c8ec-4020-ba32-fc48ac79a313"))
+	(label "B" (at 190.5 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "de980aa3-c658-4cc2-9c48-fb241a950278"))
+	(wire (pts (xy 190.5 193.04) (xy 190.5 196.85)) (stroke (width 0) (type default)) (uuid "499be2b9-13ad-4f45-b00e-18ea48cc8cf2"))
+	(wire (pts (xy 190.5 196.85) (xy 200.66 196.85)) (stroke (width 0) (type default)) (uuid "ceb6efd3-5789-4254-9113-560f1c9a2014"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 205.74 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a5e13b59-432a-4c4a-9bb1-30999da9e47d")
+		(property "Reference" "Q13"
+			(at 209.55 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 209.55 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 205.74 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 205.74 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 209.55 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 209.55 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 209.55 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 209.55 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b06bd1c0-c301-4110-b2c5-7287738a0c5c"))
+		(pin "2" (uuid "b39625cb-8efa-42fa-a843-08f2df894697"))
+		(pin "3" (uuid "b4617cd4-0b09-4179-9025-74fcc311f926"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q13") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 208.28 191.77) (xy 208.28 189.23)) (stroke (width 0) (type default)) (uuid "c7f25f1f-d63a-4799-aa8b-d7d4b6eb360d"))
+	(label "XOR_N" (at 208.28 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "416fa875-f4ee-4dc0-beb8-2e433deec68f"))
+	(wire (pts (xy 208.28 201.93) (xy 208.28 204.47)) (stroke (width 0) (type default)) (uuid "09b06026-02a5-4afc-865e-d9183dd25666"))
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7125a0b-cae7-4968-95de-217e63e714c8")
+		(property "Reference" "#PWR15"
+			(at 212.09 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 212.09 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 208.28 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 208.28 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b31c17b2-a6c7-4ab8-b9eb-649a8b2c07cb"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR15") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 226.06 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7d339100-82fe-4f92-a1da-6612a2679cd2")
+		(property "Reference" "R21"
+			(at 229.87 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 229.87 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 226.06 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 226.06 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "eec8f184-7016-4793-bcf5-abd0946602a2"))
+		(pin "2" (uuid "acb475e9-5dd8-42bc-b668-f363e75c7fb9"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R21") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 226.06 187.96) (xy 226.06 185.42)) (stroke (width 0) (type default)) (uuid "40ef484e-3f76-46de-a1d6-cf2588d76533"))
+	(label "VCC" (at 226.06 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "435a60ab-e96f-4393-b528-aa56ba4806e7"))
+	(wire (pts (xy 226.06 195.58) (xy 226.06 198.12)) (stroke (width 0) (type default)) (uuid "732da845-7f8c-47e3-9651-7ac4c9dd5857"))
+	(label "XOR_N" (at 226.06 198.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9101edf3-d2d5-4f9e-8692-2777b60f1244"))
+	(symbol
+		(lib_id "Device:R")
+		(at 238.76 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4589d117-942c-442f-87b0-a69abd6dfc71")
+		(property "Reference" "R22"
+			(at 242.57 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 242.57 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 238.76 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 238.76 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "5d678459-0981-4052-98d7-301947b9207f"))
+		(pin "2" (uuid "3fcf3ce7-5f42-495b-b875-9943e83d5f05"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R22") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 238.76 185.42) (xy 238.76 181.61)) (stroke (width 0) (type default)) (uuid "3b6d5c58-e3db-41f1-9109-0167865e5b8f"))
+	(label "XOR_N" (at 238.76 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d65ad80d-29be-4272-b1ed-d8f67f170904"))
+	(wire (pts (xy 238.76 193.04) (xy 238.76 196.85)) (stroke (width 0) (type default)) (uuid "90fdf0c0-f08f-49c7-8c7a-039ee28ae1fa"))
+	(wire (pts (xy 238.76 196.85) (xy 248.92 196.85)) (stroke (width 0) (type default)) (uuid "9c3dad0c-b43a-4d7a-9e91-214163a32b0e"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 254 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d8f5ac71-03dc-4e6e-9f5f-f0af11e93f08")
+		(property "Reference" "Q14"
+			(at 257.81 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 257.81 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 254 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 254 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 257.81 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 257.81 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 257.81 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 257.81 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "8226e2f6-52d2-4cb1-845c-bcf0d46446de"))
+		(pin "2" (uuid "9b431b90-d799-44ff-985c-ac84152a0c8f"))
+		(pin "3" (uuid "679e8133-edd6-4de9-8b9d-48fbe15ee50f"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q14") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 256.54 191.77) (xy 256.54 189.23)) (stroke (width 0) (type default)) (uuid "781d6937-2603-4aec-ab47-3fd1b3c379b4"))
+	(label "XOR" (at 256.54 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fd097dc4-daf1-4f97-bb63-3e1b1b776608"))
+	(wire (pts (xy 256.54 201.93) (xy 256.54 204.47)) (stroke (width 0) (type default)) (uuid "6f477b19-537b-46b8-913f-4ff604594e07"))
+	(symbol
+		(lib_id "power:GND")
+		(at 256.54 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2de00025-2e70-4fb8-bb85-2ae8390cf0bc")
+		(property "Reference" "#PWR16"
+			(at 260.35 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 260.35 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 256.54 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 256.54 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "e52be1b1-7150-4d56-966d-4338901923f6"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR16") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 271.78 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf04a8b1-fb44-4b6c-926a-31820ddb7a14")
+		(property "Reference" "R23"
+			(at 275.59 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 275.59 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 271.78 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 271.78 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d0441744-aa04-4cab-9ea4-63c30e4f610c"))
+		(pin "2" (uuid "44527b12-e33d-4694-a389-a11c565b209d"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R23") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 271.78 185.42) (xy 271.78 181.61)) (stroke (width 0) (type default)) (uuid "c8942e6f-5938-4dc2-b51c-176518126bf9"))
+	(label "A" (at 271.78 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "dfb828ca-b041-4be6-832b-961529081c6d"))
+	(wire (pts (xy 271.78 193.04) (xy 271.78 196.85)) (stroke (width 0) (type default)) (uuid "2003d9ee-db78-4199-ae1d-85c2613e9fd7"))
+	(wire (pts (xy 271.78 196.85) (xy 281.94 196.85)) (stroke (width 0) (type default)) (uuid "36f0b5d5-0b72-4109-a346-f369f573da1b"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 287.02 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ed51cf9-3f40-49ed-8622-f88607e36728")
+		(property "Reference" "Q15"
+			(at 290.83 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 290.83 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 287.02 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 287.02 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 290.83 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 290.83 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 290.83 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 290.83 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "35a6924e-c647-4446-8e1d-d9e5fc9c7538"))
+		(pin "2" (uuid "c89e096d-bd46-435b-8805-68bb8a61961c"))
+		(pin "3" (uuid "8019c4e8-28a1-47dc-b67a-8859d2e86381"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q15") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 289.56 191.77) (xy 289.56 189.23)) (stroke (width 0) (type default)) (uuid "55c7b52b-a77f-4142-8979-25ad6f7b3180"))
+	(label "XOR" (at 289.56 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "06937dfd-2931-4c47-8210-aff2abfbd6cc"))
+	(wire (pts (xy 289.56 201.93) (xy 289.56 204.47)) (stroke (width 0) (type default)) (uuid "2be085a4-99df-4a36-94b7-bbdf524f8eef"))
+	(label "XOR_M" (at 289.56 204.47 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "49bdce1a-c2ce-46b2-b601-88eb0b16037c"))
+	(symbol
+		(lib_id "Device:R")
+		(at 304.8 189.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "afc794ba-2990-4191-a958-26132b79c436")
+		(property "Reference" "R24"
+			(at 308.61 187.96 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 308.61 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 304.8 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 304.8 189.23 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "d4efb180-8407-4e26-811a-6310b1fbfa46"))
+		(pin "2" (uuid "20a83f62-6fa8-4b5f-bb89-a389ec6123a3"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R24") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 304.8 185.42) (xy 304.8 181.61)) (stroke (width 0) (type default)) (uuid "72308840-8c2b-4725-8a9c-7359d945e1d4"))
+	(label "B" (at 304.8 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bb791836-442a-4d8d-9ddb-eca8df2f0042"))
+	(wire (pts (xy 304.8 193.04) (xy 304.8 196.85)) (stroke (width 0) (type default)) (uuid "65f24673-59b0-4d54-8f28-cd4fed0895d8"))
+	(wire (pts (xy 304.8 196.85) (xy 314.96 196.85)) (stroke (width 0) (type default)) (uuid "bdb78d50-233f-40c1-8a9a-6e7a27857e7e"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 320.04 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a105fc5e-35b7-4091-a838-855405edf42a")
+		(property "Reference" "Q16"
+			(at 323.85 195.58 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 323.85 198.12 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 320.04 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 320.04 196.85 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 323.85 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 323.85 201.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 323.85 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 323.85 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3e4b367e-0dfc-45a2-90bc-9c7c3a003cb0"))
+		(pin "2" (uuid "4a00aade-b6d4-4fd9-8a5c-69ec9cd048c4"))
+		(pin "3" (uuid "b69a7232-260d-40a7-a368-c7d30a58dd58"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q16") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 322.58 191.77) (xy 322.58 189.23)) (stroke (width 0) (type default)) (uuid "8fb3bd08-4227-4341-a6f0-0c74261e74f5"))
+	(label "XOR_M" (at 322.58 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6600c041-06de-4391-aecb-519a82556c85"))
+	(wire (pts (xy 322.58 201.93) (xy 322.58 204.47)) (stroke (width 0) (type default)) (uuid "676df792-ad51-4bf4-a2b2-4ec24907d586"))
+	(symbol
+		(lib_id "power:GND")
+		(at 322.58 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00ea971f-3361-4c23-83c1-a465e01d733c")
+		(property "Reference" "#PWR17"
+			(at 326.39 203.2 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 326.39 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 322.58 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 322.58 204.47 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3541596e-ce1a-4702-8dd0-19fa163ae43e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR17") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 340.36 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a05caf2-f437-4697-9306-9401d683a5e1")
+		(property "Reference" "R25"
+			(at 344.17 190.5 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 344.17 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 340.36 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 340.36 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "806e025c-b52d-4938-8b6a-56b1e7fb71cd"))
+		(pin "2" (uuid "59bf6ec7-59c2-488e-af6e-da97f6b29091"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R25") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 340.36 187.96) (xy 340.36 185.42)) (stroke (width 0) (type default)) (uuid "d367e959-1f18-47c8-a6af-065171ddea14"))
+	(label "VCC" (at 340.36 185.42 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fe6070f7-ef14-4389-babc-a51590d91d38"))
+	(wire (pts (xy 340.36 195.58) (xy 340.36 198.12)) (stroke (width 0) (type default)) (uuid "ea64ae16-c0d4-4d1b-9d2f-2b5f0b7235fe"))
+	(label "XOR" (at 340.36 198.12 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a67e8a71-1d06-4e2f-9369-f32bbea77754"))
+	(text "XNOR = NOT(XOR)"
+		(exclude_from_sim yes)
+		(at 20.32 218.44 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "25d1f513-b855-4eed-aa4e-e4db83393257")
+	)
+	(text "Separate XOR + inverter. OUT=1 when A == B"
+		(exclude_from_sim yes)
+		(at 20.32 222.25 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "65280302-4fef-4de0-8358-fcb151113a41")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 20.32 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9c806213-29a6-4933-89d3-383306031001")
+		(property "Reference" "R26"
+			(at 24.13 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 24.13 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 20.32 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 20.32 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "8006c0f9-3402-497f-a2db-a3b708a42935"))
+		(pin "2" (uuid "404b4461-5193-43c7-9068-eed8213df7f6"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R26") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 20.32 234.95) (xy 20.32 231.14)) (stroke (width 0) (type default)) (uuid "35f53721-0172-4037-9ed6-185168f0cb2b"))
+	(label "A" (at 20.32 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c81340e9-c070-4b41-b971-0e04c6c87223"))
+	(wire (pts (xy 20.32 242.57) (xy 20.32 246.38)) (stroke (width 0) (type default)) (uuid "589f1cb9-eaea-4c4c-b0b1-85a1110cd7e4"))
+	(wire (pts (xy 20.32 246.38) (xy 30.48 246.38)) (stroke (width 0) (type default)) (uuid "4fdc9c20-570b-4b73-b0e0-f1f678cdbdfd"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 35.56 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3af2b013-3907-4334-89d9-c40ac6b4f3e1")
+		(property "Reference" "Q17"
+			(at 39.37 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 39.37 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 35.56 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 35.56 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 39.37 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 39.37 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 39.37 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 39.37 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "695f6421-fde2-4868-8c2f-060a0bb411d4"))
+		(pin "2" (uuid "efef0912-0142-4496-934c-e541245a7edc"))
+		(pin "3" (uuid "2535aeab-1b45-4473-9eb8-e2af99b32d1e"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q17") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 38.1 241.3) (xy 38.1 238.76)) (stroke (width 0) (type default)) (uuid "f303f89a-4458-47da-a9a2-ae4bab00a0d4"))
+	(label "XNOR_N" (at 38.1 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e2939b9c-816b-4c5d-92a8-2745e790f491"))
+	(wire (pts (xy 38.1 251.46) (xy 38.1 254)) (stroke (width 0) (type default)) (uuid "0b9bbc3c-35ff-46c6-afd5-1f99efc3b03a"))
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 254 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ebf47a98-397b-42b8-b581-1a27648812ac")
+		(property "Reference" "#PWR18"
+			(at 41.91 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 41.91 255.27 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 38.1 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 38.1 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "178ed592-87fb-449e-b767-3f8f6d939409"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR18") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 53.34 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d2e074f4-060c-4ec9-a64b-748d80649018")
+		(property "Reference" "R27"
+			(at 57.15 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 57.15 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 53.34 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 53.34 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "feef3c7b-813a-4f26-a374-2101ef3d4b2c"))
+		(pin "2" (uuid "ded63a6a-6142-4825-827c-cfc12d9bc2f2"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R27") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 53.34 234.95) (xy 53.34 231.14)) (stroke (width 0) (type default)) (uuid "3ad94e7e-740c-476a-b0f4-a1c586c0cb04"))
+	(label "B" (at 53.34 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e100b65f-4b61-4f68-9b8c-97cf4a57d89f"))
+	(wire (pts (xy 53.34 242.57) (xy 53.34 246.38)) (stroke (width 0) (type default)) (uuid "a025d524-53a3-4879-bd30-b2c8b6b25196"))
+	(wire (pts (xy 53.34 246.38) (xy 63.5 246.38)) (stroke (width 0) (type default)) (uuid "95735669-9cef-4921-9742-1b1a7da0e28e"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 68.58 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "112b5c28-faad-4565-aeff-ee1ded2deb78")
+		(property "Reference" "Q18"
+			(at 72.39 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 72.39 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 68.58 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 68.58 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 72.39 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 72.39 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 72.39 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 72.39 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "b41ada7c-fec3-4485-9693-590cfcb3bea1"))
+		(pin "2" (uuid "9deb7661-8c06-43f6-b042-6d99c24d7f54"))
+		(pin "3" (uuid "4bc9b08b-0b65-4472-9d6b-40b91c97ad74"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q18") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 71.12 241.3) (xy 71.12 238.76)) (stroke (width 0) (type default)) (uuid "462ba70d-efc9-4678-a756-28aeba572687"))
+	(label "XNOR_N" (at 71.12 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "05145769-489e-4d97-8cd9-4d29cf133cfb"))
+	(wire (pts (xy 71.12 251.46) (xy 71.12 254)) (stroke (width 0) (type default)) (uuid "a0fc0a69-0857-4ba9-a7cd-4a4e9002ed63"))
+	(symbol
+		(lib_id "power:GND")
+		(at 71.12 254 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4c2ad73e-3a81-4f46-bbd9-e8de1f885e6e")
+		(property "Reference" "#PWR19"
+			(at 74.93 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 74.93 255.27 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 71.12 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3b9b3157-8da0-443e-8db9-61bd9964c625"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR19") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 88.9 241.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "24ff2a9a-caf7-4095-a3b2-b943f72cbfd6")
+		(property "Reference" "R28"
+			(at 92.71 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 92.71 242.57 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 88.9 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 88.9 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "04ac7b9f-7b29-43c0-8f36-49859cc95829"))
+		(pin "2" (uuid "0ba02684-10e4-4721-939d-93fdb1f83c7c"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R28") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 88.9 237.49) (xy 88.9 234.95)) (stroke (width 0) (type default)) (uuid "fdc487cc-ea98-4b1e-a9d4-1602ada77532"))
+	(label "VCC" (at 88.9 234.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0b90d8ed-86ed-4957-bf24-cf83c0395889"))
+	(wire (pts (xy 88.9 245.11) (xy 88.9 247.65)) (stroke (width 0) (type default)) (uuid "cd0dcf43-04c6-4e3b-8f20-9807dc790043"))
+	(label "XNOR_N" (at 88.9 247.65 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9a3f60ec-8887-4a5a-aa68-6420176b5359"))
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df18cf2d-61d3-486d-8945-1d9aa38a6c15")
+		(property "Reference" "R29"
+			(at 105.41 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 105.41 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 101.6 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 101.6 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "9022907e-8782-43b6-8d4c-556dfdedc630"))
+		(pin "2" (uuid "73eec2fb-e23e-4226-9c7c-e76d59bfc4b1"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R29") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 101.6 234.95) (xy 101.6 231.14)) (stroke (width 0) (type default)) (uuid "260c8d3b-8988-4148-afc3-70ada161d275"))
+	(label "XNOR_N" (at 101.6 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "72fcb4bd-2cac-4628-b5de-52d10e3437a8"))
+	(wire (pts (xy 101.6 242.57) (xy 101.6 246.38)) (stroke (width 0) (type default)) (uuid "5e7fb882-e0c0-44a3-88e6-10de5016e8c8"))
+	(wire (pts (xy 101.6 246.38) (xy 111.76 246.38)) (stroke (width 0) (type default)) (uuid "10dca09d-8828-4854-bbab-249136015321"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 116.84 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0da81e23-906e-4098-8451-3908f30bdffd")
+		(property "Reference" "Q19"
+			(at 120.65 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 120.65 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 116.84 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 116.84 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 120.65 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 120.65 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 120.65 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 120.65 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "6d90fd44-698c-4399-add6-042f977fc7ed"))
+		(pin "2" (uuid "56d40724-9e2a-4730-8b8d-df3d79aefce5"))
+		(pin "3" (uuid "12196d9a-8e50-45c8-b365-9ef82435a96b"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q19") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 119.38 241.3) (xy 119.38 238.76)) (stroke (width 0) (type default)) (uuid "0536e03f-557d-40c8-a0f0-a6628f4d49f5"))
+	(label "XNOR_X" (at 119.38 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b0f93235-4e6b-4241-ae68-3d1b1016385d"))
+	(wire (pts (xy 119.38 251.46) (xy 119.38 254)) (stroke (width 0) (type default)) (uuid "ae28e7ad-609a-4651-bfd8-dca8a199d9b7"))
+	(symbol
+		(lib_id "power:GND")
+		(at 119.38 254 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0b692484-4b40-4c2c-b309-7226cc6a0212")
+		(property "Reference" "#PWR20"
+			(at 123.19 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 123.19 255.27 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 119.38 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 119.38 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "012fef4b-f5ea-41ad-9ceb-0e45402e0e00"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR20") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1ab35023-57ac-4f75-a3ec-0de95d3eb6f2")
+		(property "Reference" "R30"
+			(at 138.43 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 138.43 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 134.62 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 134.62 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f16585e7-9f1a-49a8-a923-02923e760d33"))
+		(pin "2" (uuid "1639f203-9079-4bc2-a9a4-23da9f07880b"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R30") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 134.62 234.95) (xy 134.62 231.14)) (stroke (width 0) (type default)) (uuid "4127bbc6-43ec-4b05-a6c5-a920c1563de4"))
+	(label "A" (at 134.62 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "13b4bf0b-14ed-4802-a357-c296d8db7862"))
+	(wire (pts (xy 134.62 242.57) (xy 134.62 246.38)) (stroke (width 0) (type default)) (uuid "902d9312-1f2d-4314-b2cf-b022a956301c"))
+	(wire (pts (xy 134.62 246.38) (xy 144.78 246.38)) (stroke (width 0) (type default)) (uuid "c9a9ba91-fd53-45b5-a714-a51a45bf3253"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 149.86 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb990cfe-d4ed-4b77-9029-8e5069e65f25")
+		(property "Reference" "Q20"
+			(at 153.67 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 153.67 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 149.86 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 149.86 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 153.67 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 153.67 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 153.67 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 153.67 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "f31f1ca0-0613-4948-9a08-1a1b53742fc6"))
+		(pin "2" (uuid "7339fef6-cbd6-4b9a-9e80-6d741df0ff72"))
+		(pin "3" (uuid "ea509fe6-f981-4c67-b542-01e9a03c0025"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q20") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 152.4 241.3) (xy 152.4 238.76)) (stroke (width 0) (type default)) (uuid "f8406345-a699-4804-ab5f-34bafd251cc3"))
+	(label "XNOR_X" (at 152.4 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cebb8490-3956-4195-af2e-2d5e7a808980"))
+	(wire (pts (xy 152.4 251.46) (xy 152.4 254)) (stroke (width 0) (type default)) (uuid "33278e59-3a29-4d2c-a69d-5fcf096d110f"))
+	(label "XNOR_M" (at 152.4 254 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "68606df9-cd15-4791-a473-25a0556b1bc2"))
+	(symbol
+		(lib_id "Device:R")
+		(at 167.64 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9309b84b-8700-45d9-ac6d-84e81b95d092")
+		(property "Reference" "R31"
+			(at 171.45 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 171.45 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 167.64 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 167.64 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "026a9021-2347-41af-9125-2e747ab4dd2c"))
+		(pin "2" (uuid "9e62dfb5-ff88-44a3-9bab-d248128a7799"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R31") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 167.64 234.95) (xy 167.64 231.14)) (stroke (width 0) (type default)) (uuid "490fecbb-cde5-4e82-aa68-6e1eab87d52b"))
+	(label "B" (at 167.64 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e526b695-9f06-4392-b4ba-970ef7db97d2"))
+	(wire (pts (xy 167.64 242.57) (xy 167.64 246.38)) (stroke (width 0) (type default)) (uuid "82140c18-f202-40c6-b085-8889362f5bee"))
+	(wire (pts (xy 167.64 246.38) (xy 177.8 246.38)) (stroke (width 0) (type default)) (uuid "e5b45ae0-7e52-4a89-8aa9-e106309e085e"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 182.88 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "04357bb2-4676-405f-991e-5b1683a5a4fa")
+		(property "Reference" "Q21"
+			(at 186.69 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 186.69 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 182.88 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 182.88 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 186.69 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 186.69 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 186.69 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 186.69 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "2953372f-f033-4741-8679-fc9d5954a934"))
+		(pin "2" (uuid "91911a4f-87c6-40ec-a594-ff9e9e6ac857"))
+		(pin "3" (uuid "8509c3db-28ba-4266-8501-0fefd1be9eb1"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q21") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 185.42 241.3) (xy 185.42 238.76)) (stroke (width 0) (type default)) (uuid "3d6bda64-78ee-4401-a0ab-8b023db26927"))
+	(label "XNOR_M" (at 185.42 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "42d60bec-4007-4977-a182-39d2fdff4a11"))
+	(wire (pts (xy 185.42 251.46) (xy 185.42 254)) (stroke (width 0) (type default)) (uuid "f7b30115-afb7-4ffe-a93f-0d5968c982b5"))
+	(symbol
+		(lib_id "power:GND")
+		(at 185.42 254 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dc31a78f-5613-4b12-abba-bdc6c8def4db")
+		(property "Reference" "#PWR21"
+			(at 189.23 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 189.23 255.27 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 185.42 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 185.42 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "3d67dcd7-6368-48e6-a28c-4012db9dc56f"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR21") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 203.2 241.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6039aa66-5662-4ec1-ae7b-070f2c255e80")
+		(property "Reference" "R32"
+			(at 207.01 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 207.01 242.57 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 203.2 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 203.2 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "ac28a4e4-b3e4-4f67-8ede-a00b06e982e2"))
+		(pin "2" (uuid "1d621fe7-cf9d-4f82-b5fd-fbdcfbe1edb6"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R32") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 203.2 237.49) (xy 203.2 234.95)) (stroke (width 0) (type default)) (uuid "194fb27c-08d0-4ca8-bb72-c35dbfd1b2ae"))
+	(label "VCC" (at 203.2 234.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "29221557-cdca-4b51-a74e-c0dca4669c69"))
+	(wire (pts (xy 203.2 245.11) (xy 203.2 247.65)) (stroke (width 0) (type default)) (uuid "3bb4935d-9de0-448b-8ee7-e17fba1d43d7"))
+	(label "XNOR_X" (at 203.2 247.65 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "cc3e9f58-a5f7-47b2-ba9a-f5a62086085e"))
+	(symbol
+		(lib_id "Device:R")
+		(at 215.9 238.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7660e33-c51f-48b4-902c-eae9ca0ba75f")
+		(property "Reference" "R33"
+			(at 219.71 237.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 219.71 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 215.9 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 215.9 238.76 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "202d45d8-ffe0-414d-8f92-e65e6645893d"))
+		(pin "2" (uuid "f73af2dc-ea93-480f-852d-ca56bc246535"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R33") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 215.9 234.95) (xy 215.9 231.14)) (stroke (width 0) (type default)) (uuid "6e483a72-5c5a-4054-961d-f5f18c890ef0"))
+	(label "XNOR_X" (at 215.9 231.14 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fda41755-f85d-4975-b3b1-fbeb2c654b14"))
+	(wire (pts (xy 215.9 242.57) (xy 215.9 246.38)) (stroke (width 0) (type default)) (uuid "91f7f4b6-7380-44c3-a24b-bd7556241f87"))
+	(wire (pts (xy 215.9 246.38) (xy 226.06 246.38)) (stroke (width 0) (type default)) (uuid "ddf8880a-fd58-4b98-a11e-50cceb9fdda8"))
+	(symbol
+		(lib_id "Transistor_BJT:2N3904")
+		(at 231.14 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79273c6d-5a00-408e-a69e-2285591e3c5b")
+		(property "Reference" "Q22"
+			(at 234.95 245.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "2N3904"
+			(at 234.95 247.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(at 231.14 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 231.14 246.38 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Device" "NPN"
+			(at 234.95 250.19 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Type" "GUMMELPOON"
+			(at 234.95 251.46 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 234.95 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Sim.Params" "is=6.734f xti=3 eg=1.11 vaf=74.03 bf=416.4 ne=1.259 ise=6.734f ikf=66.78m xtb=1.5 br=0.7371 nc=2 isc=0 ikr=0 rc=1 cjc=3.638p mjc=0.3085 vjc=0.75 fc=0.5 cje=4.493p mje=0.2593 vje=0.75 tr=239.5n tf=301.2p itf=0.4 vtf=4 xtf=2 rb=10"
+			(at 234.95 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "c1dd6655-6db9-4a93-a694-2fa0b9cef8d1"))
+		(pin "2" (uuid "a06def6a-21f3-4cc4-ab72-4f1fc7e542ac"))
+		(pin "3" (uuid "e6caeec4-3d3a-4e9d-be13-e6cee3d36803"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "Q22") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 233.68 241.3) (xy 233.68 238.76)) (stroke (width 0) (type default)) (uuid "e344805b-2a2e-4ed5-8882-016853bde470"))
+	(label "XNOR" (at 233.68 238.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f84d3330-6568-4613-b40c-ca0c52498e95"))
+	(wire (pts (xy 233.68 251.46) (xy 233.68 254)) (stroke (width 0) (type default)) (uuid "485a3d8f-5b16-42ec-81b4-edc4d72e6004"))
+	(symbol
+		(lib_id "power:GND")
+		(at 233.68 254 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e6e1abf8-63ed-4b66-9500-b111e0acac71")
+		(property "Reference" "#PWR22"
+			(at 237.49 252.73 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Value" "GND"
+			(at 237.49 255.27 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Footprint" ""
+			(at 233.68 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 233.68 254 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "fd2cdc3d-9861-476c-bd36-24072edf08a7"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "#PWR22") (unit 1))
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 251.46 241.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9581326e-3fae-4918-9024-e03030c2181d")
+		(property "Reference" "R34"
+			(at 255.27 240.03 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1k"
+			(at 255.27 242.57 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" ""
+			(at 251.46 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 251.46 241.3 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1" (uuid "592728c9-ace7-4d2c-a50b-813d0fa6bb5d"))
+		(pin "2" (uuid "ba6b80b2-07d6-43d2-b1cd-0f1178a2d876"))
+		(instances
+			(project "bitforge"
+				(path "/7413672a-c4ce-4ffa-adb8-af77c50c1046" (reference "R34") (unit 1))
+			)
+		)
+	)
+	(wire (pts (xy 251.46 237.49) (xy 251.46 234.95)) (stroke (width 0) (type default)) (uuid "7ccb1607-5200-417b-9108-4a8f106952ee"))
+	(label "VCC" (at 251.46 234.95 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9e64f863-4265-42c3-b3b1-18686f6f4bd1"))
+	(wire (pts (xy 251.46 245.11) (xy 251.46 247.65)) (stroke (width 0) (type default)) (uuid "e40eff4f-f2f6-4a68-bf45-1e246b037283"))
+	(label "XNOR" (at 251.46 247.65 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a021efd7-dd32-42a0-b0c7-dd2405e2e34f"))
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
